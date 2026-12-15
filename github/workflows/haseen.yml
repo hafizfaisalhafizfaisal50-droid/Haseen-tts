@@ -1,4 +1,4 @@
-name: Haseen TTS
+.name: Haseen TTS
 on: workflow_dispatch
 
 jobs:
